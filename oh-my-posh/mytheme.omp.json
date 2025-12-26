@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "version": 4,
+  "final_space": true,
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#ffce7b",
+          "template": "\u250c "
+        },
+        {
+          "type": "text",
+          "style": "powerline",
+          "foreground": "#1f1f28",
+          "background": "#8BACF4",
+          "powerline_symbol": "\ue0b0",
+          "template": "   "
+        },
+        {
+          "type": "text",
+          "style": "diamond",
+          "foreground": "#1f1f28",
+          "background": "#ED8697",
+          "powerline_symbol": "\ue0b0",
+          "template": " pwsh "
+        },
+        {
+          "type": "text",
+          "style": "powerline",
+          "foreground": "#1f1f28",
+          "background": "#8AD4CA",
+          "powerline_symbol": "\ue0b0",
+          "template": " wezterm "
+        },
+        {
+          "type": "session",
+          "style": "powerline",
+          "foreground": "#1f1f28",
+          "background": "#F5BDE6",
+          "powerline_symbol": "\ue0b0",
+          "template": " {{ .UserName }} "
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#ffce7b",
+          "template": "\u2514"
+        },
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#ffffff",
+          "template": " $"
+        }
+      ]
+    }
+  ]
+}
